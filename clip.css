@@ -1,0 +1,195 @@
+:root {
+  --green-500: hsl(171, 66%, 44%);
+  --blue-100: hsl(233, 100%, 69%);
+  --gray-700: hsl(210, 10%, 33%);
+  --gray-500: hsl(201, 11%, 66%);
+  --family: "Bai Jamjuree";
+  --font-size: 1rem;
+  --weight-1: 400;
+  --weight-2: 600;
+}
+
+body {
+  background-image: url("/clipboard/clip-images/bg-header-desktop.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  font-family: var(--family);
+  font-size: var(--font-size);
+}
+.container {
+  max-width: 90vw;
+  box-sizing: border-box;
+  margin: auto 7vw;
+}
+.box-1 {
+  width: 50vw;
+  margin: 12vh auto;
+  text-align: center;
+}
+p {
+  color: var(--gray-500);
+}
+#green {
+  background-color: var(--green-500);
+  box-shadow: 1px 2px 8px 2px hsl(174, 15%, 59%);
+  border: 1px 0.5px var(--green-500);
+}
+
+#blue {
+  background-color: var(--blue-100);
+  box-shadow: 1px 2px 8px 2px hsl(240, 6%, 85%);
+  border: 1px 0.5px var(--blue-100);
+}
+button {
+  padding: 0.7rem;
+  border-radius: 2rem;
+  color: white;
+  margin: 2rem 0px 7rem 0px;
+}
+#c-header {
+  width: 6vw;
+}
+.box-2 {
+  display: flex;
+  max-height: 65vh;
+  justify-content: space-between;
+}
+#computer {
+  width: 45vw;
+}
+#partition {
+  max-width: 30vw;
+}
+.access,
+.clipboard {
+  margin-top: 10vh;
+  text-align: center;
+}
+#devices {
+  margin-top: 100px;
+  justify-items: center;
+  width: 50vw;
+}
+.section {
+  display: flex;
+  margin: 7rem 0px;
+  gap: 3rem;
+  justify-content: space-between;
+}
+#text,
+#blacklist,
+#preview {
+  text-align: center;
+}
+.techies {
+  display: flex;
+  justify-content: space-evenly;
+}
+#google,
+#ibm,
+#micro,
+#hp,
+#vg {
+  width: 11vw;
+}
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3vh 7vw;
+  background-color: hsl(206, 10%, 87%);
+}
+#c-footer {
+  width: 3.5vw;
+  height: 7vh;
+} /*
+#footer {
+  display: flex;
+  justify-content: space-evenly;
+  width: 20vw;
+}*/
+.socials {
+  display: flex;
+  gap: 1vw;
+} /*
+.list {
+  justify-content: space-evenly;
+  font-size: 14px;
+  color: var(--gray-700);
+  display: flex;
+  flex-direction: column;
+  width: 25vw;
+}*/
+#ig,
+#fb,
+#tt {
+  padding: 5px;
+}
+@media screen and (max-width: 580px) {
+  body {
+    background-image: url("/clipboard/clip-images/bg-header-mobile.png");
+    font-size: 1.4rem;
+  }
+  .container {
+    margin: 0.5rem;
+    width: 90vw;
+    margin: 10vh 3vw;
+  }
+  #c-header {
+    width: 30vw;
+  }
+  .box-1 {
+    margin: auto;
+    width: 80vw;
+  }
+  button {
+    padding: 1.5rem;
+    width: 80vw;
+  }
+  #green,
+  #blue {
+    font-size: 1.5rem;
+    margin: 1rem auto;
+  }
+  .box-2 {
+    display: inline-block;
+  }
+  #partition,
+  .box-2 {
+    max-width: 90vw;
+  }
+  #computer {
+    height: 50vh;
+    width: 90vw;
+    margin: 4rem auto;
+  }
+  #partition {
+    text-align: center;
+  }
+  #devices {
+    width: 90vw;
+  }
+  p,
+  h3 {
+    display: block;
+  }
+  .section {
+    display: block;
+  }
+  .techies {
+    display: block;
+  }
+
+  #google,
+  #ibm,
+  #micro,
+  #hp,
+  #vg {
+    display: block;
+    margin: 5rem auto;
+    width: 35vw;
+  }
+  footer {
+    display: inline-block;
+  }
+}
